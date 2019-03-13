@@ -36,12 +36,46 @@ Docker
 * [一篇不一样的docker原理解析](https://zhuanlan.zhihu.com/p/22382728)
 * [一篇不一样的docker原理解析 提高篇](https://zhuanlan.zhihu.com/p/22403015)
 
-无状态服务VS有状态服务
+Cloud computing
+* [【超全整理】《Linux云计算从入门到精通》系列实战笔记全放送](http://www.magedu.com/74163.html?linux_wenda_zhihu_xiujiang_xuexishellkanshenmeshu_/question/19745611)
 
+linux shell Linux命令行与Shell脚本编程大全，Linux Shell脚本攻略
+
+- Gin framework
+- crypto domain
+- 敏捷开发agile dev
+
+Kafka
+Lvm
 vtep
+SSH
+Snm
+ipmi
 
-alphago 强化学习
+[轻松理解UML用例图时序图类图的教程](https://wistbean.github.io/uml.html) 
 
-深蓝 watson debater
+Uml-类图、活动图：https://zhuanlan.zhihu.com/p/28331286
 
-git submodule
+lvm
+
+理解 goroutine 的并发
+
+Shadowsocks原理
+
+[你也能写个 Shadowsocks](https://segmentfault.com/a/1190000011862912)
+
+vlan tag
+* [话说VLAN Tag 的“来龙去脉”](http://network.51cto.com/art/201801/563132.htm)
+
+串口 串口
+
+[万字长文概述NLP中的深度学习技术](https://mbd.baidu.com/newspage/data/landingsuper?context=%7B%22nid%22%3A%22news_8947584507160863735%22%7D&n_type=1&p_from=3)
+
+* [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
+* [git rebase](http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html)
+
+机器学习
+* [图解神经机器翻译中的注意力机制](https://mbd.baidu.com/newspage/data/landingsuper?context=%7B%22nid%22%3A%22news_9388142959593507437%22%7D&n_type=0&p_from=1)
+* [「全民体验」AlphaZero：FAIR田渊栋首次开源超级围棋AI](https://mbd.baidu.com/newspage/data/landingsuper?context=%7B%22nid%22%3A%22news_9240103769095845965%22%7D&n_type=0&p_from=1)
+* [预见未来！李飞飞等提出端到端系统Next预测未来路径与活动](https://mbd.baidu.com/newspage/data/landingsuper?context=%7B%22nid%22%3A%22news_8745282231755091464%22%7D&n_type=0&p_from=1)
+* [选机器学习课程怕踩雷？有人帮你选出了top 5优质课](https://mbd.baidu.com/newspage/data/landingsuper?context=%7B%22nid%22%3A%22news_9241777083908299381%22%7D&n_type=0&p_from=1)
