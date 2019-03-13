@@ -16,11 +16,15 @@
 * 传感器
 
 Datacenter
-* [以機櫃為單位重新定義IT基礎架構，Dell新推新型高密度伺服器](https://www.ithome.com.tw/review/110755)\
-
-Restful API 
+* [以機櫃為單位重新定義IT基礎架構，Dell新推新型高密度伺服器](https://www.ithome.com.tw/review/110755)
+* [从传统网络架构到SDN化，甜橙金融数据中心演进之路 ](http://www.sohu.com/a/229718591_411876)
+Restful API
+* [RESTful 架构详解](https://www.runoob.com/w3cnote/restful-architecture.html)
+* [RESTful 架构详解](https://blog.csdn.net/a_blackmoon/article/details/80608524)
 
 GRPC
+* [如何给老婆解释什么是Restful](https://blog.csdn.net/hzy38324/article/details/78360525?utm_source=gold_browser_extension)
+* [gRPC分享](https://blog.csdn.net/xuduorui/article/details/78278808)
 
 数据中心网络
 * [从 Bridge 到 OVS，探索虚拟交换机](https://www.cnblogs.com/bakari/p/8097439.html)
