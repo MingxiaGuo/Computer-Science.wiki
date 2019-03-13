@@ -35,3 +35,27 @@ Docker
 * [为什么你需要Docker的基础镜像？](http://docker.dovov.com/1259/docker-222.html)
 * [一篇不一样的docker原理解析](https://zhuanlan.zhihu.com/p/22382728)
 * [一篇不一样的docker原理解析 提高篇](https://zhuanlan.zhihu.com/p/22403015)
+
+Cloud computing
+* [【超全整理】《Linux云计算从入门到精通》系列实战笔记全放送](http://www.magedu.com/74163.html?linux_wenda_zhihu_xiujiang_xuexishellkanshenmeshu_/question/19745611)
+
+linux shell Linux命令行与Shell脚本编程大全，Linux Shell脚本攻略
+
+- Gin framework
+- crypto domain
+- 敏捷开发agile dev
+
+Kafka
+Lvm
+vtep
+SSH
+Snm
+ipmi
+
+[轻松理解UML用例图时序图类图的教程](https://wistbean.github.io/uml.html) 
+
+Uml-类图、活动图：https://zhuanlan.zhihu.com/p/28331286
+
+lvm
+
+理解 goroutine 的并发
