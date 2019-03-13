@@ -36,40 +36,12 @@ Docker
 * [一篇不一样的docker原理解析](https://zhuanlan.zhihu.com/p/22382728)
 * [一篇不一样的docker原理解析 提高篇](https://zhuanlan.zhihu.com/p/22403015)
 
-Cloud computing
-* [【超全整理】《Linux云计算从入门到精通》系列实战笔记全放送](http://www.magedu.com/74163.html?linux_wenda_zhihu_xiujiang_xuexishellkanshenmeshu_/question/19745611)
+无状态服务VS有状态服务
 
-linux shell Linux命令行与Shell脚本编程大全，Linux Shell脚本攻略
-
-- Gin framework
-- crypto domain
-- 敏捷开发agile dev
-
-Kafka
-Lvm
 vtep
-SSH
-Snm
-ipmi
 
-[轻松理解UML用例图时序图类图的教程](https://wistbean.github.io/uml.html) 
+alphago 强化学习
 
-Uml-类图、活动图：https://zhuanlan.zhihu.com/p/28331286
+深蓝 watson debater
 
-lvm
-
-理解 goroutine 的并发
-
-Shadowsocks原理
-
-[你也能写个 Shadowsocks](https://segmentfault.com/a/1190000011862912)
-
-vlan tag
-* [话说VLAN Tag 的“来龙去脉”](http://network.51cto.com/art/201801/563132.htm)
-
-串口 串口
-
-[万字长文概述NLP中的深度学习技术](https://mbd.baidu.com/newspage/data/landingsuper?context=%7B%22nid%22%3A%22news_8947584507160863735%22%7D&n_type=1&p_from=3)
-
-* [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
-* [git rebase](http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html)
+git submodule
