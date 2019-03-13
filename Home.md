@@ -71,5 +71,5 @@ vlan tag
 
 [万字长文概述NLP中的深度学习技术](https://mbd.baidu.com/newspage/data/landingsuper?context=%7B%22nid%22%3A%22news_8947584507160863735%22%7D&n_type=1&p_from=3)
 
-*[How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
-*[git rebase](http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html)
+* [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
+* [git rebase](http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html)
