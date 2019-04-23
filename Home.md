@@ -84,3 +84,6 @@ vlan tag
 * [「全民体验」AlphaZero：FAIR田渊栋首次开源超级围棋AI](https://mbd.baidu.com/newspage/data/landingsuper?context=%7B%22nid%22%3A%22news_9240103769095845965%22%7D&n_type=0&p_from=1)
 * [预见未来！李飞飞等提出端到端系统Next预测未来路径与活动](https://mbd.baidu.com/newspage/data/landingsuper?context=%7B%22nid%22%3A%22news_8745282231755091464%22%7D&n_type=0&p_from=1)
 * [选机器学习课程怕踩雷？有人帮你选出了top 5优质课](https://mbd.baidu.com/newspage/data/landingsuper?context=%7B%22nid%22%3A%22news_9241777083908299381%22%7D&n_type=0&p_from=1)
+
+
+风格迁移 强化学习 对抗训练 内部风格迁移(intrinsic style transfer)
