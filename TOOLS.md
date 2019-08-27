@@ -1,4 +1,0 @@
-* [COOGLE]()
-* [xmind]()
-* [Marginnote]()
-* 
