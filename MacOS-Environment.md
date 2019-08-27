@@ -16,3 +16,5 @@
 * anki
 * JollyFastVNC
 * Webex
+* COOGLE
+* Marginnote
