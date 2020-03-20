@@ -1,6 +1,7 @@
 * brew: [MacOS之Brew使用](https://www.jianshu.com/p/b061beb4c31c)
 * Docker
 * git
+  * [git-ssh 配置和使用](https://segmentfault.com/a/1190000002645623)
 * VS Code
 * MacVim
 * Sublime Text3
