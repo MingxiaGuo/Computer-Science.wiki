@@ -60,23 +60,15 @@ kubectl describe configmap cm-compute -n genctl
 
 
 For each "deployment" controller that you want to update, you will need to update the deploy object:
-
 kubectl edit deploy -n genctl vm-instance-controller
-
 in editor:
-
 change the "image:" to "vm-instance-controller:dev"
-
 change the "imagePullPolicy:" to "Never"
 
 
-
 For each "dameonset" controller that you want to update, the command is different:
-
 kubectl edit ds compute-agent -n genctl
-
 as with the deployment controllers, in editor:
-
 change the "image:" to "compute-agent:dev"
 
 change the "imagePullPolicy:" to "Never"
