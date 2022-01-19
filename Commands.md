@@ -2,7 +2,10 @@
 ```
 ssh -i <private_key> <user>@<ip> 
 ```
-
+## scp
+```
+scp -i <id_rsa> [user@]SRC_HOST:]file1 [user@]DEST_HOST:]file2
+```
 
 ## docker 
 ```
